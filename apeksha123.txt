@@ -1,2 +1,6 @@
 
 adding 2nd line in my file
+welcome to git
+i am riya
+i am fine
+
